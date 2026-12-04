@@ -1,0 +1,42 @@
+{
+  "_comment": "Shared MRI glossary for the group. Prompts steer Whisper per spoken language (keep them short: every token adds ~6 ms per transcription). Replacements fix recurring misrecognitions: case-insensitive, whole English words only. Personal additions go in your own config.json.",
+  "prompts": {
+    "zh": "以下是普通话夹杂英文 MRI 术语的句子。这个 UTE 序列的 TE 要再缩短一点，readout 用 radial，k-space 采样之后做 Dixon 重建，看 fat fraction 和 T2* mapping，还要校正 B0 和 B1 的不均匀。",
+    "en": "MRI research discussion. We shortened the TE of the UTE sequence, used a radial readout and Dixon water-fat separation for fat fraction and T2* mapping, and corrected B0 and B1 inhomogeneity in k-space.",
+    "fr": "Discussion de recherche en IRM. On a raccourci le TE de la séquence UTE, avec une readout radiale, une séparation eau-graisse Dixon pour la fat fraction et le T2* mapping, et une correction des inhomogénéités B0 et B1.",
+    "de": "Diskussion über MRT-Forschung. Wir haben die TE der UTE-Sequenz verkürzt, eine radiale Readout und Dixon Wasser-Fett-Trennung für Fat Fraction und T2* Mapping verwendet und B0- und B1-Inhomogenitäten korrigiert.",
+    "it": "Discussione di ricerca sulla risonanza magnetica. Abbiamo accorciato il TE della sequenza UTE, usato una readout radiale e la separazione acqua-grasso Dixon per la fat fraction e il T2* mapping, e corretto le disomogeneità di B0 e B1."
+  },
+  "replacements": {
+    "ECO": "echo",
+    "EQ": "echo",
+    "face 2": "phase 图",
+    "face tuner": "phase 图",
+    "face 图": "phase 图",
+    "Fenton": "phantom",
+    "Funtime": "phantom",
+    "k空间": "k-space",
+    "magnitude 2": "magnitude 图",
+    "microsecant": " microsecond",
+    "microsecants": " microseconds",
+    "Mikrosecants": " microseconds",
+    "Moscaloskeleton": "musculoskeletal",
+    "Moscalouskeleton": "musculoskeletal",
+    "Mosqueous Keleton": "musculoskeletal",
+    "phanton": "phantom",
+    "phase 2": "phase 图",
+    "phenton": "phantom",
+    "poised CT": "pseudo-CT",
+    "Poison City": "pseudo-CT",
+    "Poison CT": "pseudo-CT",
+    "UT Bipolar": "UTE bipolar",
+    "UT Dixon": "UTE Dixon",
+    "water fat": "water-fat",
+    "waterfart": "water-fat",
+    "waterfat": "water-fat",
+    "white fat separation": "water-fat separation",
+    "white-fat separation": "water-fat separation",
+    "单点EQ": "单点 echo",
+    "回播": "回波"
+  }
+}
